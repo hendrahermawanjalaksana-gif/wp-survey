@@ -1,0 +1,23 @@
+# WordPress Plugin Git Ignore
+# Ignore system files
+.DS_Store
+Thumbs.db
+*.log
+
+# Ignore debugging files created by agent
+schema.txt
+column_names.txt
+
+# OS X
+.LSOverride
+Icon?
+
+# Windows
+desktop.ini
+$RECYCLE.BIN/
+
+# Files created by various IDEs/Editors
+.vscode/
+.idea/
+*.swp
+*.bak

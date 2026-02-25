@@ -1,0 +1,32 @@
+/* Admin Styles for Jodoo Survey */
+
+.jodoo-survey-admin .card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, .04);
+}
+
+.jodoo-survey-admin .card h2 {
+    margin-top: 0;
+    color: #e0006f;
+}
+
+.jodoo-survey-admin .form-table th {
+    width: 150px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.jodoo-survey-admin .form-table td {
+    color: #50575e;
+}
+
+/* Custom colors for Jodoo */
+.jodoo-survey-admin .dashicons-yes-alt {
+    color: #00a32a;
+}
+
+.jodoo-survey-admin .dashicons-dismiss {
+    color: #999;
+}
